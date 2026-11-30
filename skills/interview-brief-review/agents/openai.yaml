@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务访谈准备与校验"
+  short_description: "依据已有材料准备分角色访谈文稿，逐条检查提纲与问答的证据、范围和追问合理性"
+  default_prompt: "请用 $interview-brief-review，根据现有材料准备访谈文稿，或检查我提供的提纲和问答并给出具体修改稿。"
