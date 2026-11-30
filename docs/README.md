@@ -12,7 +12,7 @@
 
 ## 访谈与资料整理
 
-- [业务访谈准备与校验 Skill](../skills/interview-brief-review/SKILL.md)：分角色文稿、逐条提纲/问答审查及完整修改稿；可单独复制使用。
+- [业务访谈准备与校验 Skill](../skills/interview-brief-review/SKILL.md)：按目的分角色准备、逐条审查及完整修改稿；检查遗漏与证据边界，可单独复制使用。
 
 - [02 客户访谈技巧](访谈/02-客户访谈技巧.md)：怎样自然地问、取得能支持判断的信息。
 - [03 现场 Checkpoint](访谈/03-现场Checkpoint.md)：现场防漏；附[两页打印版](../assets/客户现场Checkpoint.pdf)。
