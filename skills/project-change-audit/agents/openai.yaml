@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目变更联动检查"
+  short_description: "作业或功能改完后，追查模型、指标、实现、测试与交付是否漏同步，给出证据和补齐顺序"
+  default_prompt: "用 $project-change-audit 检查本次作业改动的上下游影响，找出漏改、过期结果和待确认事项，给我有依据的联动表与补齐顺序。"
